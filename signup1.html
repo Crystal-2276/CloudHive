@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudHive - Sign Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="signup1.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Left panel with curve -->
+    <aside class="left-panel">
+      <div class="big-circle"></div>
+      <svg class="curve-svg" viewBox="0 0 360 800" preserveAspectRatio="none">
+        <path d="M360,0 L260,0 C200,140 200,660 260,800 L360,800 Z" fill="#fdf9f6"></path>
+      </svg>
+      <div class="left-content">
+        <img src="assets/logo.png" alt="CloudHive Logo" class="logo">
+        <h1>CloudHive</h1>
+      <p>Streamlining stock management through real-time tracking and automation.<br>
+        <br>
+      <i>Your goods, your control anytime.</i></p>
+      </div>
+    </aside>
+
+    <!-- Right panel -->
+    <main class="right-panel">
+      <h2>Welcome!</h2>
+      <p class="subtitle">Create your account.</p>
+
+      <form class="signup-form" action="#" novalidate>
+        <input type="text" placeholder="First Name" aria-label="First Name">
+        <input type="text" placeholder="Last Name" aria-label="Last Name">
+        <input type="text" placeholder="Address" aria-label="Address">
+
+        <div class="form-row">
+          <select aria-label="Gender">
+            <option disabled selected>Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+          <input type="date" aria-label="Birthdate">
+          <input type="number" placeholder="Age" aria-label="Age" min="0">
+        </div>
+        <button class="btn" type="button" onclick="window.location.href='signup2.html'">
+          Next
+        </button>
+      </form>
+
+      <p class="login-text">Already have an account? 
+        <a href="login.html">Log In</a></p>
+    </main>
+  </div>
+</body>
+</html>

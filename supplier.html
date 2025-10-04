@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudHive - Suppliers</title>
+    
+    <link rel="stylesheet" href="supplier.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="assets/logo2.png" alt="CloudHive Logo" class="logo">
+                <h1>CloudHive</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+                    <li><a href="customers.html"><i class="fa-solid fa-users"></i><span>Customers</span></a></li>
+                    <li><a href="supplier.html" class="active"><i class="fa-solid fa-truck-fast"></i><span>Supplier</span></a></li>
+                    <li><a href="products.html"><i class="fa-solid fa-box-archive"></i><span>Products</span></a></li>
+                    <li><a href="purchase.html"><i class="fa-regular fa-credit-card"></i><span>Purchase</span></a></li>
+                    <li><a href="orders.html"><i class="fa-solid fa-receipt"></i><span>Orders</span></a></li>
+                    <li><a href="employee.html"><i class="fa-solid fa-user-tie"></i><span>Employee</span></a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h2>Suppliers</h2>
+                <div class="header-actions">
+                    <button class="btn-secondary">+/- suppliers</button>
+                    <div class="search-bar">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search">
+                    </div>
+                </div>
+            </header>
+
+            <div class="action-bar">
+                <button class="btn-primary">add/remove supplier</button>
+            </div>
+
+            <div class="data-list-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Status</th>
+                            <th>Contact</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gabriel Sebastian Cezar Sevilla</td>
+                            <td>
+                                <div class="status-badge active">
+                                    <span class="status-dot"></span>
+                                    Active
+                                </div>
+                            </td>
+                            <td>0912345678066</td>
+                        </tr>
+                        <tr>
+                            <td>Crystal Dianne Palad Diga</td>
+                            <td>
+                                <div class="status-badge inactive">
+                                    <span class="status-dot"></span>
+                                    Inactive
+                                </div>
+                            </td>
+                            <td>09876543210</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

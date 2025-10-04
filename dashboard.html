@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudHive Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="assets/logo2.png" alt="CloudHive Logo" class="logo">
+                <h1>CloudHive</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html" class="active"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+                    <li><a href="customers.html"><i class="fa-solid fa-users"></i><span>Customers</span></a></li>
+                    <li><a href="supplier.html"><i class="fa-solid fa-truck-fast"></i><span>Supplier</span></a></li>
+                    <li><a href="products.html"><i class="fa-solid fa-box-archive"></i><span>Products</span></a></li>
+                    <li><a href="purchase.html"><i class="fa-regular fa-credit-card"></i><span>Purchase</span></a></li>
+                    <li><a href="orders.html"><i class="fa-solid fa-receipt"></i><span>Orders</span></a></li>
+                    <li><a href="employee.html"><i class="fa-solid fa-user-tie"></i><span>Employee</span></a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="user-profile">
+                    <span>admin01</span>
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+            </header>
+
+            <div class="content-body">
+                <div class="stat-cards">
+                    <div class="card">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-box-archive"></i>
+                        </div>
+                        <div class="card-info">
+                            <p>Total Products</p>
+                            <h2>11</h2>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon-wrapper">
+                           <i class="fa-solid fa-box-archive"></i>
+                        </div>
+                        <div class="card-info">
+                            <p>Out Of Stock Products</p>
+                            <h2>6</h2>
+                        </div>
+                    </div>
+                </div>
+
+<div class="main-panel">
+    <div class="panel-header">
+        <h3>Sales Forecast 📈</h3>
+        <select name="period" id="period-select">
+            <option value="monthly">This Month</option>
+            <option value="quarterly">Next Quarter</option>
+            <option value="yearly">This Year</option>
+        </select>
+    </div>
+
+    <div class="chart-container">
+        <svg width="100%" height="100%" viewBox="0 0 500 150" preserveAspectRatio="xMidYMid meet">
+            <line x1="0" y1="50" x2="500" y2="50" stroke="#dcdff3" stroke-width="1"/>
+            <line x1="0" y1="100" x2="500" y2="100" stroke="#dcdff3" stroke-width="1"/>
+            <line x1="0" y1="150" x2="500" y2="150" stroke="#dcdff3" stroke-width="1"/>
+
+            <path d="M 0 120 C 50 100, 100 80, 250 85" stroke="#5356FF" stroke-width="3" fill="none"/>
+            
+            <path d="M 250 85 C 350 90, 400 40, 500 30" stroke="#5356FF" stroke-width="3" fill="none" stroke-dasharray="6, 4"/>
+            
+            <circle cx="250" cy="85" r="5" fill="#5356FF" stroke="#FBFBFF" stroke-width="2"/>
+        </svg>
+
+        <div class="axis-labels">
+            <span>Past</span>
+            <span>Present</span>
+            <span>Future</span>
+        </div>
+    </div>
+
+    <div class="forecast-summary">
+        <div class="summary-item">
+            <p>Projected Revenue</p>
+            <h4>₱1,250,400</h4>
+        </div>
+        <div class="summary-item">
+            <p>Expected Growth</p>
+            <h4 class="positive-growth">+18.5%</h4>
+        </div>
+        <div class="summary-item">
+            <p>Forecast Accuracy</p>
+            <h4>92.1%</h4>
+        </div>
+    </div>
+</div>
+</main>
+</div>
+</body>
+</html>
